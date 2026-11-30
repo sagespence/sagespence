@@ -10,8 +10,8 @@ I build web and mobile apps, internal tooling, AI systems and websites. Lately I
 |---|---|
 | [agent-safety-rails](https://github.com/sagespence/agent-safety-rails) | Design write-up of the guardrail layer I run around autonomous AI agents: checkpoint and rollback, action allowlists, an independent critic, model routing, bounded self-repair. |
 | [llm-spend-guard](https://github.com/sagespence/llm-spend-guard) | Cost cap for LLM API calls. Refuses before spending, logs every call, and proves its own cap check can fail. |
-| [copylint](https://github.com/sagespence/copylint) | Linter that flags machine-sounding copy. Withholds its verdict if its own negative controls fail. |
-| [roundseal](https://github.com/sagespence/roundseal) | Fingerprint a batch of file changes so it can be verified and restored by copy, never by replaying a patch. 81 tests. |
+| [ai-copy-checker](https://github.com/sagespence/ai-copy-checker) | Linter that flags machine-sounding copy. Withholds its verdict if its own negative controls fail. |
+| [file-change-backup](https://github.com/sagespence/file-change-backup) | Fingerprint a batch of file changes so it can be verified and restored by copy, never by replaying a patch. 81 tests. |
 
 ## Stack
 
