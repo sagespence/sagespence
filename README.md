@@ -8,6 +8,7 @@ I build web and mobile apps, internal tooling, AI systems and websites. Lately I
 
 | Repo | What it is |
 |---|---|
+| [holdfast](https://github.com/sagespence/holdfast) | Live operations dashboard on simulated data. React and TypeScript, 64 tests. [Live demo](https://sagespence.github.io/holdfast/) |
 | [agent-safety-rails](https://github.com/sagespence/agent-safety-rails) | Design write-up of the guardrail layer I run around autonomous AI agents: checkpoint and rollback, action allowlists, an independent critic, model routing, bounded self-repair. |
 | [llm-spend-guard](https://github.com/sagespence/llm-spend-guard) | Cost cap for LLM API calls. Refuses before spending, logs every call, and proves its own cap check can fail. |
 | [ai-copy-checker](https://github.com/sagespence/ai-copy-checker) | Linter that flags machine-sounding copy. Withholds its verdict if its own negative controls fail. |
