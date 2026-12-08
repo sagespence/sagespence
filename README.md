@@ -13,6 +13,7 @@ I build web and mobile apps, internal tooling, AI systems and websites. Lately I
 | [holdfast](https://github.com/sagespence/holdfast) | Live operations dashboard on simulated data. React and TypeScript, 64 tests. [Live demo](https://sagespence.github.io/holdfast/) |
 | [agent-safety-rails](https://github.com/sagespence/agent-safety-rails) | Design write-up of the guardrail layer I run around autonomous AI agents: checkpoint and rollback, action allowlists, an independent critic, model routing, bounded self-repair. |
 | [ai-copy-checker](https://github.com/sagespence/ai-copy-checker) | Linter that flags machine-sounding copy. Withholds its verdict if its own negative controls fail. |
+| [photo-cutout](https://github.com/sagespence/photo-cutout) | Cuts the subject out of a product photo with Apple Vision and writes website-ready WebP pictures plus an HTML block to paste into a page. macOS. |
 
 ## Stack
 
